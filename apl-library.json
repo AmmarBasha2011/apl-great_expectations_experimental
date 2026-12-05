@@ -1,0 +1,20 @@
+{
+  "name": "great_expectations_experimental",
+  "package": "great-expectations-experimental",
+  "version": "1.0.0",
+  "title": "مكتبة great_expectations_experimental — مكتبة great_expectations_experimental للغة APL للغة APL",
+  "description": "مكتبة great_expectations_experimental للغة APL. كلمات عربية للغة APL تلف حزمة great_expectations_experimental.",
+  "entry": "great_expectations_experimental_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "great-expectations-experimental"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "great_expectations_experimental"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-great_expectations_experimental"
+}

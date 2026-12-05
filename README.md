@@ -1,0 +1,46 @@
+# مكتبة great_expectations_experimental للغة APL
+
+مكتبة great_expectations_experimental للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `great_expectations_experimental`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل great_expectations_experimental
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد great_expectations_experimental
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `great_expectations_experimental`، فلازم تكون متسطبة:
+
+```
+pip install great-expectations-experimental
+```
+
+## الكلمات اللي بتضيفها
+
+**16 عنصراً عربياً** (الدوال: 16، الثوابت: 0).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_فوريجن_مفاتيح_ين_كولومن_ا_إلى_يكسيست_ين_كولومن_ب_فوريجن_مفاتيح_ين_كولومن_A_يكسيست_ين_كولومن_B` | `great_expectations_experimental.expectations.expect_foreign_keys_in_column_a_to_exist_in_column_b.ForeignKeysInColumnAExistInColumnB` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_فوريجن_مفاتيح_ين_كولومن_ا_إلى_يكسيست_ين_كولومن_ب_يكسبيكت_فوريجن_مفاتيح_ين_كولومن_A_إلى_يكسيست_ين_كولومن_B` | `great_expectations_experimental.expectations.expect_foreign_keys_in_column_a_to_exist_in_column_b.ExpectForeignKeysInColumnAToExistInColumnB` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_قيمة_عند_فهرس_كولومن_قيم_يملك_قيمة_فهرس` | `great_expectations_experimental.expectations.expect_value_at_index.ColumnValuesHasValueIndex` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_قيمة_عند_فهرس_يكسبيكت_قيمة_عند_فهرس` | `great_expectations_experimental.expectations.expect_value_at_index.ExpectValueAtIndex` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_بي_الفابيتيكال_كولومن_قيم_ار_الفابيتيكال` | `great_expectations_experimental.expectations.expect_column_values_to_be_alphabetical.ColumnValuesAreAlphabetical` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_بي_الفابيتيكال_يكسبيكت_كولومن_قيم_إلى_بي_الفابيتيكال` | `great_expectations_experimental.expectations.expect_column_values_to_be_alphabetical.ExpectColumnValuesToBeAlphabetical` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_تشانج_بيتوين_كولومن_قيم_إلى_تشانج_بيتوين` | `great_expectations_experimental.expectations.expect_column_values_to_change_between.ColumnValuesToChangeBetween` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_تشانج_بيتوين_يكسبيكت_كولومن_قيم_إلى_تشانج_بيتوين` | `great_expectations_experimental.expectations.expect_column_values_to_change_between.ExpectColumnValuesToChangeBetween` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_فولو_رول_كولومن_رول_فولويرس` | `great_expectations_experimental.expectations.expect_column_values_to_follow_rule.ColumnRuleFollowers` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_فولو_رول_يكسبيكت_كولومن_قيم_إلى_فولو_رول` | `great_expectations_experimental.expectations.expect_column_values_to_follow_rule.ExpectColumnValuesToFollowRule` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_نوت_بي_اوتليرس_كولومن_قيم_نوت_اوتليرس` | `great_expectations_experimental.expectations.expect_column_values_to_not_be_outliers.ColumnValuesNotOutliers` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_نوت_بي_اوتليرس_يكسبيكت_كولومن_قيم_إلى_نوت_بي_اوتليرس` | `great_expectations_experimental.expectations.expect_column_values_to_not_be_outliers.ExpectColumnValuesToNotBeOutliers` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_نوت_يحتوي_تشاراكتير_كولومن_قيم_إلى_نوت_يحتوي_تشاراكتير` | `great_expectations_experimental.expectations.expect_column_values_to_not_contain_character.ColumnValuesToNotContainCharacter` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_إلى_نوت_يحتوي_تشاراكتير_يكسبيكت_كولومن_قيم_إلى_نوت_يحتوي_تشاراكتير` | `great_expectations_experimental.expectations.expect_column_values_to_not_contain_character.ExpectColumnValuesToNotContainCharacter` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_رقم_من_ديسيمال_بلاسيس_إلى_يكوال_كولومن_قيم_ديسيمال_بلاسيس_يكوالس` | `great_expectations_experimental.expectations.expect_column_values_number_of_decimal_places_to_equal.ColumnValuesDecimalPlacesEquals` | دالة |
+| `جريت_يكسبيكتاتيونس_يكسبيريمينتال_يكسبيكتاتيونس_يكسبيكت_كولومن_قيم_رقم_من_ديسيمال_بلاسيس_إلى_يكوال_يكسبيكت_كولومن_قيم_رقم_من_ديسيمال_بلاسيس_إلى_يكوال` | `great_expectations_experimental.expectations.expect_column_values_number_of_decimal_places_to_equal.ExpectColumnValuesNumberOfDecimalPlacesToEqual` | دالة |
